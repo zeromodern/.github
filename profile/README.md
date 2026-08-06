@@ -1,73 +1,97 @@
-# ZeroModern
+<div align="center">
+  <h1>ZeroModern</h1>
+  <p><strong>Privacy-Centric Sovereign Infrastructure, Enterprise Solutions & Machine-to-Machine API Economics</strong></p>
+  
+  <p>
+    <a href="https://zeromodern.com">zeromodern.com</a> • 
+    <a href="https://0mod.com">0mod.com</a> • 
+    <a href="https://api.0mod.com">api.0mod.com</a>
+  </p>
 
-> **FROM IDEA TO IMPACT. FAST.**
-
-The technology division of Topazly. We build privacy-focused utilities, prototype hardware solutions, and drive digital transformation.
-
----
-
-## 🚀 What We Do
-
-### Rapid Prototyping
-Building functional prototypes to validate ideas, test assumptions, and gather user feedback quickly and efficiently.
-
-### Hardware & Software
-Integrating custom hardware and software to create seamless, powerful, and scalable technology solutions.
-
-### Strategic R&D
-Partnerships to explore emerging technologies and develop long-term innovation roadmaps for the Topazly ecosystem.
-
-### Scalable Architecture
-Designing and implementing robust, future-proof systems that grow and adapt with evolving business needs.
+  <p>
+    <a href="https://api.0mod.com/api/v1/discovery"><img src="https://img.shields.io/badge/API_Gateway-api.0mod.com-blue?style=for-the-badge&logo=cloudflare" alt="API Gateway"></a>
+    <a href="https://basescan.org"><img src="https://img.shields.io/badge/Protocol-HTTP_402_(x402)-0052FF?style=for-the-badge&logo=ethereum" alt="x402 Base"></a>
+    <a href="https://github.com/zeromodern"><img src="https://img.shields.io/badge/Ecosystem-ZeroModern-success?style=for-the-badge" alt="Ecosystem"></a>
+  </p>
+</div>
 
 ---
 
-## 🛠️ Featured Utility
+## 🛡 About ZeroModern
 
-### [0MOD.COM](https://0mod.com)
+**ZeroModern** builds privacy-first, sovereign computing technologies, enterprise solutions, and machine-to-machine API infrastructure designed for the era of autonomous AI agents.
 
-Privacy-first data tools designed with a strict "local-first" philosophy. We provide essential digital tools—image conversion, data formatting, and file processing—that run 100% in your browser.
-
-**Key Features:**
-- 🔒 100% Offline Capable
-- 🔐 Zero Data Upload - Files Stay on Device
-- ⚡ Instant Client-Side Processing
-
-[Launch 0mod →](https://0mod.com)
+We bridge modern web scale with absolute data privacy—ensuring systems run efficiently at the edge without sacrificing user confidentiality or enterprise compliance.
 
 ---
 
-## 🎯 Our Mission
+## 🌐 Ecosystem Map
 
-**ZERO WASTE DEV.**
+```
+                             ┌───────────────────────────────────┐
+                             │       ZEROMODERN ENTERPRISE       │
+                             │       (zeromodern.com)            │
+                             │ Privacy-Centric Business Solutions│
+                             └─────────────────┬─────────────────┘
+                                               │
+                                               ▼
+                             ┌───────────────────────────────────┐
+                             │         0MOD ECOSYSTEM            │
+                             │          (0mod.com)               │
+                             │ Privacy-First Tech & AI Utilities │
+                             └─────────────────┬─────────────────┘
+                                               │
+                                               ▼
+                             ┌───────────────────────────────────┐
+                             │      0MOD API GATEWAY             │
+                             │        (api.0mod.com)             │
+                             │  HTTP 402 Edge M2M Infrastructure │
+                             └───────────────────────────────────┘
+```
 
-Founded on the principle of lean innovation, ZeroModern acts as the technological engine for Topazly. We eliminate inefficiencies and focus on what truly matters to deliver modern, impactful technology.
+### 1. ZeroModern (`zeromodern.com`)
+* **Focus:** Enterprise privacy solutions, sovereign cloud architecture, security compliance, and privacy-centric business technology.
+* **Mission:** Empowering organizations to adopt modern AI & cloud capabilities with 100% data sovereignty and zero trust data leaks.
 
-**Core Values:**
-- ⚡ Lean Methodology
-- 💻 Full Stack Engineering
-- 🔒 Privacy-First Approach
-- 🚀 Rapid Innovation
+### 2. 0mod (`0mod.com`)
+* **Focus:** Consumer & developer privacy tools, decentralized identity, and privacy-preserving computing stacks.
+* **Mission:** Providing lightweight, zero-footprint developer tools designed around privacy-by-default principles.
+
+### 3. 0mod API Gateway (`api.0mod.com`)
+* **Focus:** Machine-to-Machine (M2M) pay-per-call micro-utilities for autonomous AI agents.
+* **Settlement:** Coinbase x402 protocol using USDC on Base.
+* **Architecture:** 100% Cloudflare Edge Workers & Cloudflare Workers AI (0ms cold start, ultra-low latency).
 
 ---
 
-## 🔗 Network
+## ⚡️ 0mod API Gateway Tools for Autonomous AI Bots
 
-- **[Topazly.com](https://topazly.com)** — Parent Company
-- **[0mod.com](https://0mod.com)** — Privacy-First Utilities
-- **[zeromodern.com](https://zeromodern.com)** — Technology Division
+Our production gateway at [`api.0mod.com`](https://api.0mod.com) provides 8 specialized edge endpoints for autonomous AI frameworks (**ElizaOS, Coinbase AgentKit, LangChain, CrewAI, AutoGPT**):
 
----
-
-## 📊 Organization
-
-**Parent:** Topazly LLC  
-**Unit:** ZeroModern  
-**Status:** Operational  
-**Focus:** Technology Development & Prototyping
+* 🕷 **`stealth-dom`** ($0.05 USDC): Headless web page fetch from Cloudflare edge bypassing simple IP blocks.
+* 🔒 **`airgap-scrub`** ($0.02 USDC): PII redaction engine (SSN, Phone, Email, ZIP) powered by Workers AI Llama 3.1.
+* ⚡️ **`rag-shrink`** ($0.005 USDC): Strips HTML bloat down to clean markdown/headings to save 90% LLM token costs.
+* 🧹 **`code-denoise`** ($0.01 USDC): Strips comments, docstrings, and sourcemaps from code files for AI coding agents.
+* 🔍 **`domain-check`** ($0.01 USDC): Real-time global RDAP domain availability & WHOIS lookup.
+* 📊 **`dex-price-summary`** ($0.005 USDC): Real-time DEX token price, 24h volume, and liquidity summaries across chains.
+* 📈 **`x-sentiment`** ($0.03 USDC): Social & market sentiment classification via Workers AI Llama 3.1.
+* 👁 **`image-ocr-shrink`** ($0.03 USDC): Extracts text and table markdown from images via Workers AI Vision Llama 3.2.
 
 ---
 
-*Engineering robust solutions. A Topazly Company.*
+## 📦 Open Source Framework Libraries
 
-© 2026 ZEROMODERN
+We maintain public framework wrappers so autonomous bots can consume 0mod tools out of the box:
+
+* 🤖 **Coinbase AgentKit Action Provider:** [`zeromodern/agentkit-provider-0mod`](https://github.com/zeromodern/agentkit-provider-0mod)
+* 🧠 **ElizaOS Plugin:** [`zeromodern/eliza-plugin-0mod`](https://github.com/zeromodern/eliza-plugin-0mod)
+* 🐍 **LangChain / CrewAI Python Package:** [`zeromodern/x402-0mod-tools`](https://github.com/zeromodern/x402-0mod-tools)
+* 🔌 **Model Context Protocol (MCP) Server:** [`zeromodern/0mod-mcp-server`](https://github.com/zeromodern/0mod-mcp-server)
+
+---
+
+## 📫 Connect & Partner
+
+* **Business & Enterprise:** [zeromodern.com](https://zeromodern.com)
+* **Developer Gateway:** [api.0mod.com](https://api.0mod.com)
+* **API Discovery Manifest:** `https://api.0mod.com/api/v1/discovery`
