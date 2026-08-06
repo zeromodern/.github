@@ -11,7 +11,6 @@
   <p>
     <a href="https://zeromodern.com"><img src="https://img.shields.io/badge/Website-zeromodern.com-black?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ZeroModern Website"></a>
     <a href="https://api.0mod.com/api/v1/discovery"><img src="https://img.shields.io/badge/API_Gateway-api.0mod.com-0052FF?style=for-the-badge&logo=cloudflare&logoColor=white" alt="API Gateway"></a>
-    <a href="https://x.com/zeromodern"><img src="https://img.shields.io/badge/X-@zeromodern-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="X Twitter"></a>
   </p>
 </div>
 
